@@ -17,7 +17,7 @@ const Productslist = () => {
     <div className='grid grid-cols-4'>
       {products.map((product)=>{
         return(
-            <div className=''>
+            <div key={product.id} className=''>
                 <img className='w-48' src={product.images[0]} alt="" />
                 <h1 className='font-bold'>{product.title}</h1>
                 <h2 className='font-semibold'>category: {product.category}</h2>
